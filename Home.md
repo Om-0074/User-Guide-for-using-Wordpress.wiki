@@ -12,7 +12,10 @@
 ## Uploading files and images
 ### Do the steps below steps to add images and file in git hub.
 1. Go to the Code page in your respository. 
-2. Click on add files, if you are new user and not yet added any files in git hub then the page might looks like different on your screen
+2. Click on add files, if you are new user and not yet added any files in git hub then the page might looks like different on your screen.
+
+![image](https://github.com/user-attachments/assets/8bc1d207-e6bf-4750-aabc-ad249aae50c0)
+
 3. 
 
 ## Heading 2
